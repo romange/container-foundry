@@ -1,7 +1,7 @@
 #!/bin/bash
 set -e
 
-OPENSSL_VERSION="3.4.5"
+OPENSSL_VERSION="3.5.10"
 OPENSSL_DIR="/usr/local/ssl"
 CONFIGURE_PARAMS=(
     no-shared
